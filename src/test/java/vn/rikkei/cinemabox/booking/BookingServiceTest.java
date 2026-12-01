@@ -116,7 +116,7 @@ class BookingServiceTest {
     }
 
     @Test
-    void datDongThoi_motSuatChiChu_khongBanVuotSoGhe() throws Exception {
+    void datDongThoi_motSuatChieu_khongBanVuotSoGhe() throws Exception {
         Showtime showtime = showtimeRepository.findAll().stream()
                 .filter(s -> s.getAvailableSeats() >= 5 && s.getAvailableSeats() <= 20)
                 .filter(s -> s.getPrice() <= 1_000_000L)
